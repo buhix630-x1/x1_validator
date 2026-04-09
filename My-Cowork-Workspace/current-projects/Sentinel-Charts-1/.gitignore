@@ -1,0 +1,10 @@
+# API key file — NEVER upload this to GitHub
+.env
+
+# Python cache files — auto-generated, not needed in repo
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit local config
+.streamlit/secrets.toml
